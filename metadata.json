@@ -1,0 +1,5 @@
+{
+  "name": "VibeCode PHP Orchestrator",
+  "description": "A Multi-Agent AI system that transforms Thai 'Vibe' prompts into full-stack PHP/MySQL applications with a production-ready structure.",
+  "requestFramePermissions": []
+}
